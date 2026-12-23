@@ -1,0 +1,6 @@
+{
+  "name": "OrionBot Studio",
+  "description": "Single-file Discord.py and Gemini bot generator, configurator, and deployment guide tailored for 300 MB Pterodactyl hosting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
